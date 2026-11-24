@@ -4,7 +4,7 @@
 
 Năm 1982, bác sĩ Morooka lần đầu mô tả một tình trạng kỳ lạ: trẻ em bị tiêu chảy nhẹ (do virus) nhưng lại bị co giật, dù trẻ không hề bị mất nước nặng, không rối loạn điện giải hay hạ đường huyết.
 
-Cơn co giật đi kèm với các triệu chứng tiêu chảy nhẹ ở những trẻ vốn khỏe mạnh. Điểm mấu chốt là **trẻ không bị sốt (trước và sau khi giật),** không bị mất nước nặng và không có các bệnh lý nguy hiểm về não như viêm não hay viêm màng não.
+Cơn co giật đi kèm với các triệu chứng tiêu chảy nhẹ ở những trẻ vốn khỏe mạnh. Điểm mấu chốt là trẻ không bị sốt (trước và sau khi giật), không bị mất nước nặng và không có các bệnh lý nguy hiểm về não như viêm não hay viêm màng não.
 
 
 ## Đặc điểm lâm sàng 
