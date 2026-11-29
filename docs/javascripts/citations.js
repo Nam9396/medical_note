@@ -27,18 +27,29 @@
   // Tên viết tắt của tổ chức trong ngoặc vuông: "World Health Organization [WHO], 2026"
   var ABBR = "(?:\\s*\\[[^\\]]+\\])?";
   // Trong ngoặc: "Kaplan & Kim, 2025" | "Tunkel et al., 2004" | "WHO, 2026" | "World Health Organization [WHO], 2026"
+  // Chữ cái đầu tên đứng trước họ (APA 8.20): "X.-W. Li et al., 2018" → họ "Li"
+  var INITIALS = "(?:\\p{Lu}\\.(?:-?\\p{Lu}\\.)*\\s+)?";
   var RE_PAREN_ITEM = new RegExp(
-    "(" + NAME + ")(?:\\s+" + ETAL + "|\\s*(?:&|và)\\s*" + NAME + ")?" + ABBR + ",\\s*" + YEAR,
+    INITIALS + "(" + NAME + ")(?:\\s+" + ETAL + "|\\s*(?:&|và)\\s*" + NAME + ")?" + ABBR + ",\\s*" + YEAR,
     "gu"
   );
   // Trong câu: "Kim et al. (2021)" | "Kaplan và Kim (2025)" | "WHO (2026)"
   var RE_NARRATIVE = new RegExp(
-    "(" + NAME + ")(?:\\s+" + ETAL + "|\\s+(?:&|và)\\s+" + NAME + ")?" + ABBR + "\\s+\\(" + YEAR + "\\)",
+    INITIALS + "(" + NAME + ")(?:\\s+" + ETAL + "|\\s+(?:&|và)\\s+" + NAME + ")?" + ABBR + "\\s+\\(" + YEAR + "\\)",
     "gu"
   );
   var RE_PAREN_GROUP = /\(([^()]*\d{4}[a-z]?)\)/g;
   // Bản không cờ "g" để lấy tên tác giả đầu tiên
   var RE_PAREN_ITEM_ONE = new RegExp(RE_PAREN_ITEM.source, "u");
+
+  // Tên viết tắt của tổ chức, đọc từ lần trích đầu tiên trong bài:
+  // "Bộ Y tế [BYT], 2024" → aliases["byt"] = "Bộ Y tế"
+  var aliases = {};
+  var RE_DEF = /([^\[\];]+?)\s*\[([^\]]+)\]/g;
+
+  function canon(name) {
+    return aliases[norm(name)] || name;
+  }
 
   function norm(s) {
     return s
@@ -100,6 +111,9 @@
       // Phân biệt các tài liệu cùng tác giả đầu + cùng năm nhưng khác đồng tác giả
       // (vd. "Bonadio & Smith, 1990" và "Bonadio et al., 1990")
       var surnames = authorSurnames(head);
+      // Tác giả tập thể ghi tên gốc + [tên tiếng Anh]: lấy các tên trong ngoặc vuông
+      var groups = (head.match(/\[[^\]]+\]/g) || []).map(function (g) { return g.slice(1, -1); });
+      if (!surnames.length && groups.length >= 2) surnames = groups;
       var firstKeys = [norm(author)];
       if (lastWord && lastWord !== author) firstKeys.push(norm(lastWord));
       firstKeys.forEach(function (f) {
@@ -159,14 +173,14 @@
   // full: nguyên văn trích dẫn, dùng để biết dạng "X & Y" hay "X et al." khi có
   // nhiều tài liệu cùng tác giả đầu và cùng năm
   function lookup(index, author, year, full) {
-    var a = norm(author);
+    var a = norm(canon(author));
     if (full) {
       if (/et al|và cộng sự|và cs/.test(full)) {
         if (index[a + "+etal" + year]) return index[a + "+etal" + year];
       } else {
         var m2 = full.match(/(?:&|\svà\s)\s*([^,(\[]+)/);
         if (m2) {
-          var k2 = a + "+" + norm(m2[1].trim().split(/\s+/).pop()) + year;
+          var k2 = a + "+" + norm(canon(m2[1].trim()).split(/\s+/).pop()) + year;
           if (index[k2]) return index[k2];
         }
       }
@@ -195,26 +209,76 @@
     node.parentNode.replaceChild(frag, node);
   }
 
+  // Một trích dẫn có tên viết tắt hoặc tên có chữ thường/một chữ cái
+  // ("Bộ Y tế [BYT], 2024", "Taiwan Centers for Disease Control [Taiwan CDC] & ... [TSN], 2016")
+  function parseLoose(part) {
+    var m = part.match(/^(\s*)(.+?),\s*(\d{4}[a-z]?)\b/);
+    if (!m) return null;
+    var names = m[2];
+    var shortName = null;
+    var md;
+    RE_DEF.lastIndex = 0;
+    while ((md = RE_DEF.exec(names))) {
+      var full = md[1].replace(/^\s*(?:&|và)\s*/, "").trim();
+      if (shortName === null) shortName = md[2].trim();
+      if (full) aliases[norm(md[2])] = full;
+    }
+    var clean = names.replace(/\s*\[[^\]]+\]/g, "").trim();
+    var first = clean.split(/\s*&\s*|\s+và\s+|\s+(?:et al\.?|và cộng sự|và cs\.?)/)[0].trim();
+    return {
+      start: m[1].length, end: m[0].length, author: first, year: m[3], full: clean,
+      short: shortName || first
+    };
+  }
+
+  // Duyệt các nhóm trong ngoặc, gọi fn(phần, vị trí) cho từng phần cách nhau bởi ";"
+  function eachPart(inner, fn) {
+    var pos = 0;
+    inner.split(";").forEach(function (part) { fn(part, pos); pos += part.length + 1; });
+  }
+
+  function collectAliases(nodes) {
+    nodes.forEach(function (node) {
+      var m;
+      RE_PAREN_GROUP.lastIndex = 0;
+      while ((m = RE_PAREN_GROUP.exec(node.nodeValue))) {
+        eachPart(m[1], function (part) { if (/\[[^\]]+\]/.test(part)) parseLoose(part); });
+      }
+    });
+  }
+
   function processParenthetical(nodes, index) {
     nodes.forEach(function (node) {
       replaceMatches(node, RE_PAREN_GROUP, function (m) {
         var inner = m[1];
         var items = [];
         var resolvedAny = false;
-        RE_PAREN_ITEM.lastIndex = 0;
-        var it;
-        while ((it = RE_PAREN_ITEM.exec(inner))) {
-          var id = lookup(index, it[1], it[2], it[0]);
-          if (id) resolvedAny = true;
-          items.push({ start: it.index, end: it.index + it[0].length, text: it[0], id: id });
-        }
+        eachPart(inner, function (part, off) {
+          var found = [];
+          if (!/\[[^\]]+\]/.test(part)) {
+            RE_PAREN_ITEM.lastIndex = 0;
+            var it;
+            while ((it = RE_PAREN_ITEM.exec(part))) {
+              found.push({ start: off + it.index, end: off + it.index + it[0].length, text: it[0],
+                           id: lookup(index, it[1], it[2], it[0]), short: it[1] });
+            }
+          }
+          if (!found.length) {
+            // Dạng có [VIẾT TẮT] hoặc tên không theo mẫu: chỉ nhận khi khớp danh mục
+            var lo = parseLoose(part);
+            var lid = lo && lookup(index, lo.author, lo.year, lo.full);
+            if (lid) found.push({ start: off + lo.start, end: off + lo.end,
+                                  text: part.slice(lo.start, lo.end), id: lid, short: lo.short });
+          }
+          found.forEach(function (x) { if (x.id) resolvedAny = true; items.push(x); });
+        });
         if (!resolvedAny) return null; // "(2000–2008)", "(Mỹ, 1998)"... giữ nguyên
 
         var span = document.createElement("span");
         span.className = "cite";
         // Dùng cho chế độ gọn: chip "Kaplan +1", tooltip gộp tất cả nguồn
         var ids = items.filter(function (x) { return x.id; }).map(function (x) { return x.id; });
-        var firstAuthor = (items[0].text.match(RE_PAREN_ITEM_ONE) || [])[1] || items[0].text;
+        var firstAuthor = items[0].short || items[0].text;
         span.setAttribute("data-short", items.length > 1 ? firstAuthor + " +" + (items.length - 1) : firstAuthor);
         span.setAttribute("data-refs", ids.join(" "));
         span.tabIndex = 0;
@@ -248,6 +312,23 @@
           return frag;
         }
         return null;
+      });
+    });
+  }
+
+  // Trích dẫn trong câu bằng tên đầy đủ đã khai báo viết tắt nhưng không theo mẫu NAME:
+  // "Bộ Y tế (2024)"
+  function processAliasNarrative(nodes, index) {
+    var fulls = Object.keys(aliases).map(function (k) { return aliases[k]; })
+      .filter(function (f, i, arr) { return arr.indexOf(f) === i; })
+      .map(function (f) { return f.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); });
+    if (!fulls.length) return;
+    var re = new RegExp("(" + fulls.join("|") + ")\\s+\\((\\d{4}[a-z]?)\\)", "gu");
+    nodes.forEach(function (node) {
+      if (!node.parentNode) return;
+      replaceMatches(node, re, function (m) {
+        var id = lookup(index, m[1], m[2], m[0]);
+        return id ? link(m[0], id, "cite-narrative") : null;
       });
     });
   }
@@ -422,8 +503,10 @@
     var refs = buildIndex(root);
     if (!refs) return;
 
+    collectAliases(textNodes(root));
     processParenthetical(textNodes(root), refs.index);
     processNarrative(textNodes(root), refs.index);
+    processAliasNarrative(textNodes(root), refs.index);
     processTableCells(textNodes(root), refs.index);
     hide();
     bindTooltip();

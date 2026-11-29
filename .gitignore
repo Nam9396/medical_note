@@ -2,3 +2,4 @@
 # Bản sao lưu tạm
 _backup*/
 *.bak-*
+_to_delete/

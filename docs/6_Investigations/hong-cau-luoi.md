@@ -15,6 +15,26 @@ Trước một trẻ thiếu máu, câu hỏi đầu tiên là: tủy có đang 
 | Tăng (tủy đáp ứng tốt) | Tan máu, chảy máu cấp hoặc mạn (Rai et al., 2023; Parodi et al., 2020) |
 | Thấp hoặc không tương xứng | Giảm sản xuất: thiếu sắt, thiếu B12/folate, thiếu máu do bệnh mạn/viêm, suy tủy, ức chế tủy do nhiễm trùng, giảm nguyên hồng cầu thoáng qua, cơn bất sản trong bệnh tan máu (ví dụ parvovirus B19) (Rai et al., 2023; Parodi et al., 2020) |
 
+### 1.1. Có thiếu máu hay không quyết định đọc chỉ số nào
+
+Xác định có thiếu máu trước (so Hb, Hct với ngưỡng theo tuổi, mục 3.4), rồi mới chọn chỉ số để đọc.
+
+| | Có thiếu máu | Không thiếu máu |
+|---|---|---|
+| **Câu hỏi** | Tủy đáp ứng có tương xứng với mức thiếu máu không? | Có rối loạn tạo hồng cầu tiềm ẩn chưa làm giảm Hb không? |
+| **RET %** | Không đọc thẳng, vì bị thổi phồng (mục 3.1) | Đọc thẳng, so với ngưỡng theo tuổi (mục 2.1) |
+| **ARC** | Chỉ số chính. So với mức thiếu máu: > 100 000/µL là có đáp ứng | So với ngưỡng bình thường |
+| **RI, RPI** | Tính để phân loại tăng sinh hay giảm sinh | **Không tính.** Không thiếu máu thì không có HCL chuyển dịch; chia thời gian trưởng thành sẽ hạ RPI giả tạo, dễ đọc nhầm là "giảm sinh" |
+| **RET-He** | Phân biệt thiếu máu thiếu sắt, hạn chế sắt do viêm | Phát hiện thiếu sắt khi chưa thiếu máu |
+| **IRF** | Đọc cùng ARC: tủy mới được kích thích hay đang hồi phục | Phát hiện tủy hồi phục sớm |
+
+Các tình huống vẫn cần đọc HCL dù chưa thiếu máu:
+
+- **Tan máu còn bù:** tủy tăng sản xuất bù đủ nên Hb bình thường, nhưng ARC tăng (ví dụ cầu hồng cầu di truyền thể nhẹ).
+- **Ức chế tủy sớm:** HCL chỉ lưu hành khoảng 1 ngày, còn hồng cầu sống lâu hơn nhiều, nên HCL giảm trước khi Hb kịp giảm (parvovirus B19, thuốc, hóa trị).
+- **Theo dõi điều trị sắt:** RET-He và ARC thay đổi trước Hb (mục 4.1).
+- **Hồi phục tủy sau hóa trị, ghép tủy:** IRF tăng trước ARC (mục 4.2).
+
 
 ## 2. Các chỉ số trên phiếu
 
@@ -25,8 +45,18 @@ Trước một trẻ thiếu máu, câu hỏi đầu tiên là: tủy có đang 
 | **RET-He** (Sysmex) / CHr (Siemens) | Lượng hemoglobin trong mỗi HCL (pg) | "Ảnh chụp" lượng sắt đưa vào hồng cầu trong vài ngày gần nhất. Cùng khái niệm, khác máy (mục 4.1) | **Ngưỡng:** CHr ở trẻ em 27,5 pg (thiếu sắt), 26 pg (thiếu máu thiếu sắt) (Parodi et al., 2020); RET-He 33,5 và 31,6 pg (ngưỡng tầm soát, J Clin Med, 2021). Phiếu NĐ1 không in ngưỡng. **Cách dùng:** dùng ngưỡng của đúng loại máy, không chuyển ngưỡng CHr sang RET-He. Ngưỡng cao để tầm soát (nhạy, nhiều dương giả), ngưỡng thấp để nghĩ nhiều hơn. Dưới ngưỡng → hồng cầu đang thiếu sắt; luôn loại trừ thalassemia thể ẩn |
 | **IRF** | Tỷ lệ HCL non (huỳnh quang trung bình + cao) trên tổng HCL | Tăng khi tủy bị kích thích mạnh và mới (Geldard et al., 2009) | **Ngưỡng:** 6–20% ở người lớn không thiếu máu (Geldard et al., 2009); khác nhau theo máy, chưa chuẩn hóa. Phiếu NĐ1 không in ngưỡng. **Cách dùng:** luôn đọc cùng ARC. IRF cao + ARC cao → tủy đáp ứng; IRF cao + ARC chưa tăng → tủy bắt đầu hồi phục. Thiếu sắt có thể làm IRF tăng giả (Geldard et al., 2009) |
 
-- **Sau vài tháng đầu:** RET % khoảng 1,5%. ARC khoảng 25 000–75 000/µL, tương đương người lớn (Parodi et al., 2020).
-- **Nhũ nhi:** một nguồn ghi 2–6% (Gaur & Sehgal, 2021). Phiếu của BV Nhi Đồng 1 dùng khoảng tham chiếu RET % 2,5–6,5%.
+### 2.1. Ngưỡng tham chiếu RET % và ARC theo tuổi
+
+| Tuổi | RET % | ARC |
+|---|---|---|
+| Sơ sinh | 3–6% (Van Leeuwen & Bladh, 2025) | < 2 tuần: 39 600–137 500/µL (Van Leeuwen & Bladh, 2025) |
+| Nhũ nhi | 0,4–2,8% (Van Leeuwen & Bladh, 2025) | — |
+| Trẻ > 3 tháng | Khoảng 1,5% (Parodi et al., 2020) | 25 000–75 000/µL (Parodi et al., 2020) |
+| Người lớn | 0,5–2,5% (Van Leeuwen & Bladh, 2025) | Từ 2 tuần tuổi đến người lớn: 47 000–152 000/µL (Van Leeuwen & Bladh, 2025) |
+
+- **Khoảng 2,5–6,5% của phiếu BV Nhi Đồng 1 chỉ hợp với sơ sinh.** Sau vài tháng tuổi, RET % 0,5–2% là bình thường. Đọc theo phiếu sẽ đánh giá nhầm là "giảm". Khoảng 2,5–6,5% trùng với khoảng IRF lúc sinh trong Van Leeuwen & Bladh (2025); nên hỏi khoa xét nghiệm nguồn của khoảng này.
+- **Nhũ nhi:** một nguồn khác ghi 2–6% (Gaur & Sehgal, 2021), cao hơn hẳn nguồn trên.
+- **ARC:** hai nguồn chênh nhau (25 000–75 000 so với 47 000–152 000/µL), do khác phương pháp đếm. ARC sát ngưỡng dưới cần đọc cùng Hb, IRF và bệnh cảnh, không kết luận chỉ từ một con số.
 - **Sơ sinh:** HCL cao nhất lúc sinh, giảm đột ngột trong những ngày đầu, tăng nhẹ trong 3 tuần sau. Đến 3 tháng tuổi mới về khoảng của trẻ lớn. Chưa có ngưỡng chuẩn cho sơ sinh (Parodi et al., 2020).
 - **IRF:** một nghiên cứu ở người lớn không thiếu máu ghi nhận trung bình 0,13 (khoảng 0,06–0,20, tức 6–20%) (Geldard et al., 2009). Khoảng tham chiếu khác nhau theo máy và chưa được chuẩn hóa (Geldard et al., 2009).
 
@@ -70,7 +100,32 @@ RET % "bình thường" ở một trẻ thiếu máu có thể là không đủ.
 
 ### 3.4. Lưu ý riêng ở trẻ em
 
-- Chọn Hct chuẩn: công thức kinh điển dùng 45% (người lớn nam) (Rai et al., 2023). Nhũ nhi có Hct bình thường thấp hơn nhiều (phiếu NĐ1: 32–42%). Dùng 45% sẽ hạ thấp RPI ở trẻ nhỏ.
+- Chọn Hct chuẩn: công thức kinh điển dùng 45% (người lớn nam) (Rai et al., 2023). Trẻ em có Hct bình thường thấp hơn nhiều (bảng dưới; phiếu NĐ1 in 32–42% cho mọi tuổi). Dùng 45% sẽ hạ thấp RPI ở trẻ nhỏ.
+
+**Hct bình thường theo tuổi** (trung bình và giới hạn dưới = −2 SD)
+
+| Tuổi | Hct trung bình (%) | Giới hạn dưới (%) |
+|---|---|---|
+| Lúc sinh (máu cuống rốn) | 51 | 42 |
+| 1–3 ngày | 56 | 45 |
+| 1 tuần | 54 | 42 |
+| 1 tháng | 43 | 31 |
+| 2 tháng | 35 | 28 |
+| 2–6 tháng | 36 | 28 |
+| 6 tháng – < 2 tuổi | 37 | 33 |
+| 2–4 tuổi | 38 | 34 |
+| 5–7 tuổi | 39 | 35 |
+| 8–11 tuổi | 40 | 36 |
+| 12–14 tuổi, nữ | 41 | 36 |
+| 12–14 tuổi, nam | 43 | 37 |
+| 15–17 tuổi, nữ | 41 | 36 |
+| 15–17 tuổi, nam | 46 | 38 |
+| Người lớn, nữ | 42 | 37 |
+| Người lớn, nam | 47 | 40 |
+
+(Orkin et al., 2014; dòng 2–6 tháng: Moses, n.d.)
+
+- **Giới hạn dưới** dùng để xác định có thiếu máu hay không (mục 1.1). **Giá trị trung bình** dùng làm Hct chuẩn trong công thức RI.
 - Cách làm thực dụng: dùng Hct trung bình theo tuổi làm mẫu số, và ghi rõ đã dùng giá trị nào. 
 - Hoặc dùng thẳng ARC: không cần chọn Hct chuẩn. Ở trẻ thiếu máu, ARC > 100 000/µL thường được xem là tủy có đáp ứng.
 
@@ -156,9 +211,15 @@ Hillman, R. S., Ault, K. A., Leporrier, M., & Rinder, H. M. (2011). *Hematology 
 
 Labor 28. (n.d.). *Retikulozytenproduktionsindex* [Hướng dẫn xét nghiệm]. https://www.labor28.de/media/2skf0vhm/27_retikulozytenproduktionsindex.pdf
 
+Moses, S. (n.d.). *Hematocrit*. Family Practice Notebook. https://fpnotebook.com/HemeOnc/Lab/Hmtcrt.htm
+
+Orkin, S. H., Nathan, D. G., Ginsburg, D., Look, A. T., Fisher, D. E., & Lux, S. E. (2014). *Nathan and Oski's hematology and oncology of infancy and childhood* (8th ed.). Elsevier Saunders.
+
 Parodi, E., Romano, F., & Ramenghi, U. (2020). How we use reticulocyte parameters in workup and management of pediatric hematologic diseases. *Frontiers in Pediatrics, 8*, Article 588617. https://doi.org/10.3389/fped.2020.588617
 
 Rai, D., Wilson, A. M., & Moosavi, L. (2023). Histology, reticulocytes. In *StatPearls*. StatPearls Publishing. https://www.ncbi.nlm.nih.gov/books/NBK542172/
+
+Van Leeuwen, A. M., & Bladh, M. L. (2025). Reticulocyte count. In *Davis's lab & diagnostic tests* (11th ed.). F.A. Davis. https://nursing.unboundmedicine.com/nursingcentral/view/Davis-Lab-and-Diagnostic-Tests/425395/all/Reticulocyte_Count
 
 Varisano Klinikum Frankfurt Höchst. (2013). *Retikulozyten-Produktionsindex (RPI)* [Danh mục xét nghiệm]. https://varisano.de/fileadmin/01_Medizinische-Experten-Abteilungen/Krankenhaeuser/kfh/01_kliniken-zentren/labor/analyseverzeichnis/r/rpix.pdf
 

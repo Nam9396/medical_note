@@ -29,6 +29,8 @@ Phổ bệnh gồm ổ Ghon, bệnh hạch rốn phổi và cạnh khí quản, 
 </figure>
 
 
+![alt text](../assets/images/_inbox/lao-phoi-chan-doan-image-4.png)
+
 
 ## Nhiễm lao không triệu chứng và nguy cơ tiến triển
 
@@ -321,7 +323,7 @@ Kết quả IGRA không xác định phần lớn do ống chứng dương (mito
 | Dịch hút mũi họng | Trẻ nhỏ, tuyến cơ sở | Ít xâm lấn, ít nguy cơ lây qua khí dung | Hiệu suất thấp hơn |
 | Phân | Mọi trẻ, tuyến cơ sở | Không xâm lấn, dễ lấy, được chấp nhận cao | Cần xử lý thêm ở phòng xét nghiệm |
 
-*Ghi chú.* Tổng hợp từ American Academy of Pediatrics (2024) và WHO (2022b, 2026a).
+<small>*Ghi chú.* Tổng hợp từ American Academy of Pediatrics (2024) và WHO (2022b, 2026a).</small>
 
 Một số số liệu về hiệu suất:
 
