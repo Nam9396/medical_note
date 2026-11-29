@@ -578,31 +578,28 @@ a:hover {
   white-space: nowrap;
 }
 
-/* Gọn: ẩn chữ "(Tác giả, năm; ...)", chỉ hiện chip ngắn "Kaplan +1" */
+/* Gọn: ẩn chữ "(Tác giả, năm; ...)", chỉ hiện một dấu ” xám nhạt trên ô vuông bo góc nền xanh rất nhạt.
+   Rê chuột / Tab vào dấu → tooltip hiện đầy đủ tài liệu; nút "Hiện trích dẫn" → hiện tên tác giả */
 [data-cite="compact"] .md-typeset .cite:not(.cite-cell) {
   font-size: 0;
   cursor: help;
   outline: none;
 }
 [data-cite="compact"] .md-typeset .cite:not(.cite-cell)::before {
-  content: attr(data-short);
+  content: "";
   display: inline-block;
-  font-size: 0.6rem;
-  line-height: 1;
-  font-weight: 500;
-  padding: 0.22em 0.5em;
+  font-size: 0.42rem;
+  width: 1.3em;
+  height: 1.3em;
   margin: 0 0.1em;
-  border-radius: 999px;
-  background-color: #eef2f7;
-  color: #64748b;
-  vertical-align: 0.12em;
-  white-space: nowrap;
-  transition: background-color 0.15s ease, color 0.15s ease;
+  border-radius: 2px;                      /* hình vuông bo góc */
+  vertical-align: 0.25em;
+  background: #f5f9fc url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23cdd4dc' d='M4 3h4a2 2 0 0 1 2 2v5c0 4.5-2.2 8-5.2 10.4l-1.3-1.5C5.6 17 6.6 14.6 6.7 12H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM15 3h4a2 2 0 0 1 2 2v5c0 4.5-2.2 8-5.2 10.4l-1.3-1.5c2.1-1.9 3.1-4.3 3.2-6.9H15a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z'/%3E%3C/svg%3E") center / 0.82em no-repeat;   /* nền xanh rất nhạt, dấu xám nhạt */
+  transition: background-color 0.15s ease;
 }
 [data-cite="compact"] .md-typeset .cite:not(.cite-cell):hover::before,
 [data-cite="compact"] .md-typeset .cite:not(.cite-cell):focus-visible::before {
-  background-color: #e0f2fe;
-  color: #0284c7;
+  background: #e0f2fe url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%2364748b' d='M4 3h4a2 2 0 0 1 2 2v5c0 4.5-2.2 8-5.2 10.4l-1.3-1.5C5.6 17 6.6 14.6 6.7 12H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM15 3h4a2 2 0 0 1 2 2v5c0 4.5-2.2 8-5.2 10.4l-1.3-1.5c2.1-1.9 3.1-4.3 3.2-6.9H15a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z'/%3E%3C/svg%3E") center / 0.82em no-repeat;   /* đậm hơn một bậc khi rê chuột */
 }
 
 /* Tooltip gộp nhiều nguồn: vạch ngăn giữa các tài liệu */
