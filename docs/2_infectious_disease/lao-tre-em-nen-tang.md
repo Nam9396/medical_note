@@ -283,7 +283,7 @@ Hướng dẫn WHO định nghĩa trẻ em là người dưới 10 tuổi và v�
 
 American Academy of Pediatrics. (2024). Tuberculosis. In D. W. Kimberlin, R. Banerjee, E. D. Barnett, R. Lynfield, & M. H. Sawyer (Eds.), *Red Book: 2024–2027 report of the Committee on Infectious Diseases* (33rd ed., pp. 888–919). American Academy of Pediatrics.
 
-Cruz, A. T., & Starke, J. R. (2025). Tuberculosis. In J. D. Cherry, S. L. Kaplan, G. J. Demmler-Harrison, W. J. Steinbach, P. J. Hotez, & J. V. Williams (Eds.), *Feigin and Cherry's textbook of pediatric infectious diseases* (9th ed., pp. 975–1008). Elsevier.
+Cruz, A. T., & Starke, J. R. (2025). Tuberculosis. In J. D. Cherry, S. L. Kaplan, G. J. Demmler-Harrison, W. J. Steinbach, P. J. Hotez, & J. V. Williams (Eds.), *Feigin and Cherry's textbook of pediatric infectious diseases* (9th ed., Vol. 1, pp. 975–1008.e13). Elsevier. https://doi.org/10.1016/B978-0-323-82763-8.00096-0
 
 da Costa, F. B. P., Nicol, M. P., Botha, M., Workman, L., Arcêncio, R. A., Zar, H. J., & Martinez, L. (2024). *Mycobacterium tuberculosis* infection and tuberculosis disease in the first decade of life: A South African birth cohort study. *The Lancet Child & Adolescent Health, 8*(12), 891–899. https://doi.org/10.1016/s2352-4642(24)00256-6
 

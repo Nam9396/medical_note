@@ -778,7 +778,7 @@ Haydar, S. M., Hallit, S. R., Hallit, R. R., Salameh, P. R., Faddoul, L. J., Cha
 
 Hoen, B., Varon, E., de Debroucker, T., Fantin, B., Grimprel, E., Wolff, M., & Duval, X. (2019). Management of acute community-acquired bacterial meningitis (excluding newborns). Long version with arguments. *Médecine et Maladies Infectieuses, 49*(6), 405–441. https://doi.org/10.1016/j.medmal.2019.03.009
 
-Kaplan, S. L., & Kim, K. S. (2025). Bacterial meningitis beyond the neonatal period. In *Feigin and Cherry's textbook of pediatric infectious diseases* (9th ed., pp. 314–338.e7). Elsevier. https://doi.org/10.1016/B978-0-323-82763-8.00031-5
+Kaplan, S. L., & Kim, K. S. (2025). Bacterial meningitis beyond the neonatal period. In J. D. Cherry, S. L. Kaplan, G. J. Demmler-Harrison, W. J. Steinbach, P. J. Hotez, & J. V. Williams (Eds.), *Feigin and Cherry's textbook of pediatric infectious diseases* (9th ed., Vol. 1, pp. 314–338.e7). Elsevier. https://doi.org/10.1016/B978-0-323-82763-8.00031-5
 
 Maconochie, I. K., & Bhaumik, S. (2016). Fluid therapy for acute bacterial meningitis. *Cochrane Database of Systematic Reviews, 2016*(11), CD004786. https://doi.org/10.1002/14651858.CD004786.pub5
 

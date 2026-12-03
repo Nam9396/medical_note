@@ -593,7 +593,7 @@ Cruz, A. T., & Starke, J. R. (2010). Pediatric tuberculosis. *Pediatrics in Revi
 
 Cruz, A. T., & Starke, J. R. (2016). Managing tuberculosis infection in children in the USA: An update. *Future Microbiology, 11*, 669–684. https://doi.org/10.2217/fmb-2016-0027
 
-Cruz, A. T., & Starke, J. R. (2025). Tuberculosis. In J. D. Cherry, S. L. Kaplan, G. J. Demmler-Harrison, W. J. Steinbach, P. J. Hotez, & J. V. Williams (Eds.), *Feigin and Cherry's textbook of pediatric infectious diseases* (9th ed., pp. 975–1008). Elsevier.
+Cruz, A. T., & Starke, J. R. (2025). Tuberculosis. In J. D. Cherry, S. L. Kaplan, G. J. Demmler-Harrison, W. J. Steinbach, P. J. Hotez, & J. V. Williams (Eds.), *Feigin and Cherry's textbook of pediatric infectious diseases* (9th ed., Vol. 1, pp. 975–1008.e13). Elsevier. https://doi.org/10.1016/B978-0-323-82763-8.00096-0
 
 Davies, M. A., Connell, T., Johannisen, C., Wood, K., Pienaar, S., Wilkinson, K. A., Wilkinson, R. J., Zar, H. J., Eley, B., Beatty, D., Curtis, N., & Nicol, M. P. (2009). Detection of tuberculosis in HIV-infected children using an enzyme-linked immunospot assay. *AIDS, 23*(8), 961–969. https://doi.org/10.1097/qad.0b013e32832956ad
 

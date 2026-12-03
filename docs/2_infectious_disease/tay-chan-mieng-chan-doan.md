@@ -602,7 +602,7 @@ Insyafiana, A., & Nur'aeny, N. (2025). Striking oral manifestation of primary he
 
 Jia, R., Yin, J., Zhao, J., Jia, Y., Li, L., Zhang, W., Wang, F., Liu, Y., & Bai, Y. (2025). Identification of enterovirus 71 hand, foot and mouth disease from other enteroviruses by microfluidic digital PCR. *BMC Infectious Diseases, 25*(1), 1510. https://doi.org/10.1186/s12879-025-11724-6
 
-Krogstad, P. (2025). Enteroviruses, parechoviruses, and Saffold viruses. In J. D. Cherry, S. L. Kaplan, G. J. Demmler-Harrison, W. J. Steinbach, P. J. Hotez, & J. V. Williams (Eds.), *Feigin and Cherry's textbook of pediatric infectious diseases* (9th ed., pp. 1573–1620). Elsevier.
+Krogstad, P. (2025). Enteroviruses, parechoviruses, and Saffold viruses. In J. D. Cherry, S. L. Kaplan, G. J. Demmler-Harrison, W. J. Steinbach, P. J. Hotez, & J. V. Williams (Eds.), *Feigin and Cherry's textbook of pediatric infectious diseases* (9th ed., Vol. 2, pp. 1572–1620.e22). Elsevier. https://doi.org/10.1016/B978-0-323-82763-8.00166-7
 
 Kuntz, T., Koushk-Jalali, B., Tigges, C., Silling, S., di Cristanziano, V., Wieland, U., Oellig, F., & Kreuter, A. (2019). Atypische Hand-Fuß-Mund-Krankheit [Atypical variant of hand-foot-mouth disease]. *Der Hautarzt, 70*(12), 964–968. https://doi.org/10.1007/s00105-019-4452-2
 

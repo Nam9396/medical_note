@@ -454,7 +454,7 @@ Chiappini, E., Lo Vecchio, A., Garazzino, S., Marseglia, G. L., Bernardi, F., Ca
 
 Cruz, A. T., & Starke, J. R. (2010). Pediatric tuberculosis. *Pediatrics in Review, 31*(1), 13–25. https://doi.org/10.1542/pir.31-1-13
 
-Cruz, A. T., & Starke, J. R. (2025). Tuberculosis. In J. D. Cherry, S. L. Kaplan, G. J. Demmler-Harrison, W. J. Steinbach, P. J. Hotez, & J. V. Williams (Eds.), *Feigin and Cherry's textbook of pediatric infectious diseases* (9th ed., pp. 975–1008). Elsevier.
+Cruz, A. T., & Starke, J. R. (2025). Tuberculosis. In J. D. Cherry, S. L. Kaplan, G. J. Demmler-Harrison, W. J. Steinbach, P. J. Hotez, & J. V. Williams (Eds.), *Feigin and Cherry's textbook of pediatric infectious diseases* (9th ed., Vol. 1, pp. 975–1008.e13). Elsevier. https://doi.org/10.1016/B978-0-323-82763-8.00096-0
 
 Daniel, B. D., Grace, G. A., & Natrajan, M. (2019). Tuberculous meningitis in children: Clinical management & outcome. *The Indian Journal of Medical Research, 150*(2), 117–130. https://doi.org/10.4103/ijmr.ijmr_786_17
 
