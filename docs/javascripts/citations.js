@@ -174,6 +174,13 @@
   // nhiều tài liệu cùng tác giả đầu và cùng năm
   function lookup(index, author, year, full) {
     var a = norm(canon(author));
+    // Tên viết tắt gồm nhiều tác giả tập thể: "Taiwan CDC & TPA, 2014" → tra nguyên cụm
+    // "Taiwan CDC & TPA" trong bảng viết tắt trước khi tách theo "&"
+    if (full) {
+      var whole = full.split(/,\s*\d{4}|\s*\(\d{4}/)[0].replace(/\s*\[[^\]]+\]/g, "").trim();
+      var al = aliases[norm(whole)];
+      if (al && index[norm(al) + year]) return index[norm(al) + year];
+    }
     if (full) {
       if (/et al|và cộng sự|và cs/.test(full)) {
         if (index[a + "+etal" + year]) return index[a + "+etal" + year];
