@@ -1,5 +1,10 @@
 # Điều trị bệnh tay chân miệng ở trẻ em
 
+<div class="article-meta" markdown>
+<span class="article-meta__author">**ThS. BS. Nguyễn Thành Nam**</span>
+<span class="article-meta__affil">Bộ môn Nhi, Trường Đại học Khoa học Sức khỏe, ĐHQG-HCM</span>
+</div>
+
 ## Tóm tắt
 
 Bệnh tay chân miệng (TCM) chưa có thuốc điều trị đặc hiệu nên chỉ điều trị hỗ trợ, theo dõi sát và xử trí theo phân độ (Bộ Y tế [BYT], 2024; X.-W. Li et al., 2018). Mọi trẻ cần được khám thần kinh, hô hấp và tuần hoàn ngay từ lần đầu, vì trẻ có nguy cơ thường khởi đầu kín đáo rồi xấu đi rất nhanh, nhất là trong 5 ngày đầu của bệnh (X.-W. Li et al., 2018; World Health Organization Regional Office for the Western Pacific [WHO WPRO], 2011). Giật mình, li bì, nôn nhiều, sốt cao kéo dài, mạch nhanh không tương xứng với nhiệt độ và tăng huyết áp theo tuổi là các dấu hiệu chuyển độ cần tìm ở mọi lần khám (BYT, 2024). Độ 1 được điều trị ngoại trú với hướng dẫn gia đình và lịch tái khám chặt chẽ (BYT, 2024). Từ độ 2a trẻ phải nhập viện, độ 2b cần theo dõi sát tại phòng cấp cứu hay hồi sức, độ 3 và độ 4 cần hồi sức tích cực với theo dõi huyết động liên tục (BYT, 2024; WHO WPRO, 2011). 

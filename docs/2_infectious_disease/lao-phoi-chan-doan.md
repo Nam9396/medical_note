@@ -20,17 +20,12 @@ Lao trong lồng ngực ở trẻ chủ yếu là lao nguyên phát, với biể
 Phổ bệnh gồm ổ Ghon, bệnh hạch rốn phổi và cạnh khí quản, chèn ép đường thở hoặc hạch vỡ vào phế quản, viêm phổi bã đậu, tràn dịch màng phổi hoặc màng ngoài tim, lao kê và lao kiểu người lớn. *Bệnh hạch không biến chứng là thể hay gặp nhất*, chiếm gần một nửa số ca trong một loạt ca bệnh gồm 307 trẻ (Marais & Schaaf, 2014).
 
 
-
 <figure markdown="span">
   ![Phức hợp Ghon trong lao nguyên phát](../assets/images/_inbox/lao-phoi-chan-doan-image-2.png){ .img-md }
   <figcaption markdown="span">**Hình 1.** Phức hợp Ghon trong lao nguyên phát<br>
   <span class="fig-note">*Ghi chú.* Ổ tổn thương nhu mô màu trắng xám nằm dưới màng phổi, ở phần dưới của thùy trên (mũi tên đỏ). Bên trái là các hạch rốn phổi có hoại tử bã đậu (mũi tên xanh).</span><br>
   <span class="fig-source">Trích từ Kumar et al. (2015), Hình 8-26, tr. 375. Bản quyền © 2015 Elsevier.</span></figcaption>
 </figure>
-
-
-![alt text](../assets/images/_inbox/lao-phoi-chan-doan-image-4.png)
-
 
 ## Nhiễm lao không triệu chứng và nguy cơ tiến triển
 
