@@ -33,7 +33,7 @@ Trẻ mắc hội chứng này thường có các biểu hiện sau:
 - Đỉnh cao là từ 1 - 2 tuổi 
 - Nữ ưu thế hơn một chút 
 - Đa số trẻ mắc CwG không có tiền sử gia đình bị động kinh
-- Một nghiên cứu gần đây cho thấy có tới **16,4%** trẻ mắc CwG có người thân (hàng thứ nhất hoặc thứ hai) từng bị động kinh
+- Một nghiên cứu gần đây cho thấy có tới 16,4% trẻ mắc CwG có người thân (hàng thứ nhất hoặc thứ hai) từng bị động kinh
 
 
 ## Đặc điểm co giật 
@@ -117,8 +117,8 @@ Hầu hết bệnh nhân mắc CwG chỉ cần thực hiện các xét nghiệm 
 
 **2. Thuốc điều trị (Điểm đặc biệt)**
 
-* **Hiệu quả thấp:** Các thuốc nhóm **Benzodiazepines** (như Seduxen, Midazolam) – vốn thường dùng cắt cơn co giật thông thường – lại ít hiệu quả với CwG.
-* **Hiệu quả cao:** * **Carbamazepine:** Hiệu quả rất tốt ngay cả ở **liều thấp (5mg/kg/ngày)**.
+* **Hiệu quả thấp:** Các thuốc nhóm Benzodiazepines (như Seduxen, Midazolam) – vốn thường dùng cắt cơn co giật thông thường – lại ít hiệu quả với CwG.
+* **Hiệu quả cao:** Carbamazepine hiệu quả rất tốt ngay cả ở liều thấp (5mg/kg/ngày).
     * **Lidocaine:** Cũng được ghi nhận là có hiệu quả cắt cơn tốt.
 
 **3. Tiên lượng (Cực kỳ tốt)**
