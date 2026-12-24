@@ -270,12 +270,13 @@
                            id: lookup(index, it[1], it[2], it[0]), short: it[1] });
             }
           }
-          if (!found.length) {
-            // Dạng có [VIẾT TẮT] hoặc tên không theo mẫu: chỉ nhận khi khớp danh mục
+          if (!found.some(function (x) { return x.id; })) {
+            // Dạng có [VIẾT TẮT] hoặc tên không theo mẫu ("Subcommittee on Urinary Tract
+            // Infection et al., 2011"): chỉ nhận khi khớp danh mục
             var lo = parseLoose(part);
             var lid = lo && lookup(index, lo.author, lo.year, lo.full);
-            if (lid) found.push({ start: off + lo.start, end: off + lo.end,
-                                  text: part.slice(lo.start, lo.end), id: lid, short: lo.short });
+            if (lid) found = [{ start: off + lo.start, end: off + lo.end,
+                                text: part.slice(lo.start, lo.end), id: lid, short: lo.short }];
           }
           found.forEach(function (x) { if (x.id) resolvedAny = true; items.push(x); });
         });
